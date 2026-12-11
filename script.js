@@ -3,7 +3,7 @@ var CONFIG = {
   shopee:     "https://shopee.co.id/VGA-Colorful-GeForce-RTX-5070-Ti-Battle-AX-SFF-16GB-V-GDDR7-256bit-i.1894786457.47668919697?extraParams=%7B%22display_model_id%22%3A431586730020%2C%22model_selection_logic%22%3A3%7D&image_ids=id-11134207-81zte-mu1w4ubbtq0w68",            // link toko Shopee
   tiktokshop: "https://youtu.be/5SZYz7lZRRI?si=MfiGWWKC_yNzWhy7",       // link toko TikTok Shop
   instagram:  "https://www.instagram.com/shafurzacandles/",       // link Instagram
-  tiktok:     "https://www.tiktok.com/",          // link akun TikTok
+  tiktok:     "https://www.tiktok.com/@shafurza.candles?_r=1&_t=ZS-9C80SlI87rW",          // link akun TikTok
   whatsapp:   ""                                  // nomor WA format 62812xxxxxxx (kosong = pilih kontak sendiri)
 };
 /* ========================================================================== */
